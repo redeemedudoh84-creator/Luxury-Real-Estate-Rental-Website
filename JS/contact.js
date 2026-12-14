@@ -54,13 +54,16 @@ const emailInput = document.getElementById("email");
 const messageInput = document.getElementById("message");
 const termsCheckbox = document.getElementById("terms");
 const submitBtn = document.getElementById("submitBtn");
+const form = document.getElementById('letsconnectform');
 
 function checkFormStatus() {
   const hasName = nameInput.value.trim() !== "";
   const hasEmail = emailInput.value.trim() !== "";
   const hasMessage = messageInput.value.trim() !== "";
   const termsAccepted = termsCheckbox.checked;
-
+  
+  submitBtn.classList.remove('loading');
+  
   if (hasName && hasEmail && hasMessage && termsAccepted) {
     submitBtn.disabled = false;
   } else {
@@ -72,3 +75,12 @@ nameInput.addEventListener("input", checkFormStatus);
 emailInput.addEventListener("input", checkFormStatus);
 messageInput.addEventListener("input", checkFormStatus);
 termsCheckbox.addEventListener("change", checkFormStatus);
+
+sessionStorage.setItem('previousPage', window.location.href);
+
+form.addEventListener('submit', function() {
+  submitBtn.classList.add('loading');
+  submitBtn.disabled = true;
+});
+
+checkFormStatus();

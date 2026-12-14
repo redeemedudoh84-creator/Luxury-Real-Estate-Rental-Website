@@ -135,3 +135,4 @@ const villasData = {
         amenities: allAmenities, distances: standardDistances, kitchen: standardKitchen
     }
 };
+

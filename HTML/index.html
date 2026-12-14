@@ -342,7 +342,8 @@
 
 </section>
 
-<section class="top-pick-villas"><h3 class="villa-card__name">
+<section class="top-pick-villas">
+    <h3 class="villa-card__name">
     
 </h3>
     <div class="top-pick-villas__header">
@@ -1062,7 +1063,7 @@
 
 </section>
 
-<!--     <section class="about-us-main-content-area">
+<section class="about-us-main-content-area">
     
     <div class="about-us-main-content-area-wrapper">
         
@@ -1100,7 +1101,8 @@
         
     </div>
     
-</section> -->
+    </section>
+    
 
 <section class="home-page-cta-image">
     <p>
@@ -1196,7 +1198,11 @@
 
                         <div class="contact-form-middle">
 
-                            <form class="form">
+                            <form class="form" id="letsconnectform" action="https://api.web3forms.com/submit" method="POST" autocomplete="on">
+
+  <input type="hidden" name="access_key" value="ab6ea732-9303-48f8-a5bf-28c659f1d461">
+  
+  <input type="hidden" name="redirect" value="https://luxuryrealestateproject.vercel.app/HTML/thank-you.html">
 
                                 <div class="form-row">
 
@@ -1237,7 +1243,7 @@
 
                         <div class="contact-form-bottom">
 
-                            <button type="submit" class="sendbtn" id="submitBtn" disabled>SEND</button>
+                            <button type="submit" form="letsconnectform" class="sendbtn" id="submitBtn" disabled>SEND</button>
 
                         </div>
 
@@ -1367,5 +1373,3 @@
     <script src="/JS/script.js"></script>
     <script src="/JS/search-bar.js"></script>
 </body>
-
-</html>
